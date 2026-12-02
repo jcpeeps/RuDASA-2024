@@ -1,0 +1,52 @@
+.wrapper {
+  margin-bottom: 40px;
+}
+
+/* The scrolling window. Taller than before, so whole posters are visible. */
+.window {
+  height: clamp(520px, 80vh, 860px);
+  overflow-x: hidden;
+  overflow-y: hidden;
+  border-radius: 12px;
+}
+
+/* Pure CSS columns replace the Masonry script. Change the numbers below to change the column count. */
+.grid {
+  column-count: 1;
+  column-gap: 10px;
+}
+
+.image {
+  display: block;
+  width: 100%;
+  height: auto;
+  margin: 0 0 10px;
+  border-radius: 8px;
+  break-inside: avoid;
+}
+
+@media (min-width: 480px) {
+  .grid { column-count: 2; }
+}
+
+@media (min-width: 768px) {
+  .grid { column-count: 3; }
+}
+
+@media (min-width: 992px) {
+  .grid { column-count: 4; }
+}
+
+@media (min-width: 1200px) {
+  .grid { column-count: 5; }
+}
+
+/* Phones: a window that fits the screen */
+@media (max-width: 767.98px) {
+  .window { height: 75vh; }
+}
+
+/* If a visitor asked for reduced motion, nothing moves and they scroll the window themselves */
+@media (prefers-reduced-motion: reduce) {
+  .window { overflow-y: auto; }
+}
