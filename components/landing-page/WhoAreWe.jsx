@@ -7,8 +7,8 @@ export default function WhoAreWe({ content }) {
     
     return (
         <section className="bg-light px-3" id="who-are-we">
-            <div className="container py-2 py-lg-5">
-                <div className="row my-5 py-2 py-lg-5">
+            <div className="container pt-2 pt-lg-5 pb-2 pb-lg-3">
+                <div className="row mt-5 mb-3 pt-2 pt-lg-5 pb-2 pb-lg-3">
                     <div className="col-xs-12 col-sm-12 col-md-12 col-lg-6 col-xl-6">
                         <h1 className="display-4 fw-bold mb-5">Who are we?</h1>
                         <p>{content.about}</p>
@@ -33,5 +33,3 @@ export default function WhoAreWe({ content }) {
         </section>
     )
 }
-
-
