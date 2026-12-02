@@ -12,8 +12,8 @@ export default function MemberMapView({ data, error, scope, mapEl, controls }) {
 
     return (
         <section className="px-3" id="member-map" style={{ overflow: "hidden", maxWidth: "100%" }}>
-            <div className="container py-2 py-lg-5">
-                <div className="my-5 py-2 py-lg-5">
+            <div className="container py-2 py-lg-3">
+                <div className="my-3 py-2 py-lg-3">
                     <h1 className="display-4 fw-bold mb-4 text-center">Where our members work</h1>
                     <p className="text-center mx-auto mb-4" style={{ maxWidth: 700 }}>
                         Every facility where a RuDASA member works has a pin. Choose a province or district,
