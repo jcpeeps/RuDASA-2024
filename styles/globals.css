@@ -426,3 +426,23 @@ div:hover > .press-statement-title {
 		height: clamp(340px, 60vh, 560px) !important;
 	}
 }
+
+/* ===== Justified text across the site (paragraphs and list items inside the main content) ===== */
+main p,
+main li {
+	text-align: justify;
+	hyphens: auto;
+	-webkit-hyphens: auto;
+}
+
+/* Anything centred or right-aligned with Bootstrap classes (text-center, text-end) keeps its alignment,
+   because those classes override the rule above. Small cards stay left-aligned, because justified
+   text looks stretched in narrow boxes. */
+.card-width p,
+.partner-width p,
+.resc-card-width p,
+.contact-card p {
+	text-align: left;
+	hyphens: manual;
+	-webkit-hyphens: manual;
+}
