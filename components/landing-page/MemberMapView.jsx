@@ -43,6 +43,7 @@ export default function MemberMapView({ data, error, scope, mapEl, controls }) {
                             <div style={{ position: "relative", maxWidth: "100%", overflow: "hidden", borderRadius: 12, isolation: "isolate", contain: "paint" }}>
                                 <div
                                     ref={mapEl}
+                                    className="mm-map"
                                     style={{
                                         width: "100%",
                                         height: "clamp(420px, 65vh, 620px)",
