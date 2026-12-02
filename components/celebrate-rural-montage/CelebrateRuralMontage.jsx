@@ -1,8 +1,7 @@
 import React, { useEffect, useRef } from 'react'
-import styles from './CelebrateRuralMontage.module.css'
 
 const SPEED = 35           // pixels per second
-const RESUME_DELAY = 1500  // ms after a finger lifts before the scrolling restarts
+const RESUME_DELAY = 1500  // ms after a finger lifts before the scrolling restarts (phones only)
 
 export default function CelebrateRuralMontage({ images }) {
   const boxRef = useRef(null)
@@ -37,18 +36,13 @@ export default function CelebrateRuralMontage({ images }) {
       frame = requestAnimationFrame(step)
     }
 
-    const pause = () => { clearTimeout(timer); paused = true }
-    const resume = (delay) => {
+    // Phones only: pause while a finger is touching the montage, restart shortly after it lifts
+    const onTouchStart = () => { clearTimeout(timer); paused = true }
+    const onTouchEnd = () => {
       clearTimeout(timer)
-      timer = setTimeout(() => { pos = box.scrollTop; paused = false }, delay)
+      timer = setTimeout(() => { pos = box.scrollTop; paused = false }, RESUME_DELAY)
     }
-    const onEnter = () => pause()
-    const onLeave = () => resume(0)
-    const onTouchStart = () => pause()
-    const onTouchEnd = () => resume(RESUME_DELAY)
 
-    box.addEventListener('mouseenter', onEnter)
-    box.addEventListener('mouseleave', onLeave)
     box.addEventListener('touchstart', onTouchStart, { passive: true })
     box.addEventListener('touchend', onTouchEnd)
     box.addEventListener('touchcancel', onTouchEnd)
@@ -66,8 +60,6 @@ export default function CelebrateRuralMontage({ images }) {
       cancelAnimationFrame(frame)
       clearTimeout(timer)
       observer.disconnect()
-      box.removeEventListener('mouseenter', onEnter)
-      box.removeEventListener('mouseleave', onLeave)
       box.removeEventListener('touchstart', onTouchStart)
       box.removeEventListener('touchend', onTouchEnd)
       box.removeEventListener('touchcancel', onTouchEnd)
@@ -75,20 +67,76 @@ export default function CelebrateRuralMontage({ images }) {
   }, [])
 
   return (
-    <div className={`container py-2 py-lg-3 ${styles.wrapper}`}>
+    <div className="container py-2 py-lg-3 crm-wrapper">
       <h1 className="px-3 display-4 fw-bold mb-5">Celebrate Rural Montage</h1>
-      <div className={styles.window} ref={boxRef}>
-        <div className={styles.grid}>
+      <div className="crm-window" ref={boxRef}>
+        <div className="crm-grid">
           {images.map((image, index) => (
+            // eslint-disable-next-line @next/next/no-img-element
             <img
               key={image}
               src={image}
               alt={`Celebrating Rural Service story ${index + 1}`}
-              className={styles.image}
+              className="crm-image"
             />
           ))}
         </div>
       </div>
+
+      <style jsx>{`
+        .crm-wrapper {
+          margin-bottom: 40px;
+        }
+
+        /* The scrolling window. Taller than before, so whole posters are visible. */
+        .crm-window {
+          height: clamp(520px, 80vh, 860px);
+          overflow-x: hidden;
+          overflow-y: hidden;
+          border-radius: 12px;
+        }
+
+        /* Pure CSS columns replace the Masonry script. Change the numbers below to change the column count. */
+        .crm-grid {
+          column-count: 1;
+          column-gap: 10px;
+        }
+
+        .crm-image {
+          display: block;
+          width: 100%;
+          height: auto;
+          margin: 0 0 10px;
+          border-radius: 8px;
+          break-inside: avoid;
+        }
+
+        @media (min-width: 480px) {
+          .crm-grid { column-count: 2; }
+        }
+
+        @media (min-width: 768px) {
+          .crm-grid { column-count: 3; }
+        }
+
+        @media (min-width: 992px) {
+          .crm-grid { column-count: 4; }
+        }
+
+        @media (min-width: 1200px) {
+          .crm-grid { column-count: 5; }
+        }
+
+        /* Phones: a window that fits the screen */
+        @media (max-width: 767.98px) {
+          .crm-window { height: 75vh; }
+        }
+
+        /* If a visitor asked for reduced motion, nothing moves and they scroll the window themselves */
+        @media (prefers-reduced-motion: reduce) {
+          .crm-window { overflow-y: auto; }
+        }
+      `}</style>
     </div>
   )
 }
