@@ -1,7 +1,6 @@
 import React, { useEffect, useRef } from 'react'
 
-const SPEED = 35           // pixels per second
-const RESUME_DELAY = 1500  // ms after a finger lifts before the scrolling restarts (phones only)
+const SPEED = 35  // pixels per second
 
 export default function CelebrateRuralMontage({ images }) {
   const boxRef = useRef(null)
@@ -16,15 +15,13 @@ export default function CelebrateRuralMontage({ images }) {
     let last = 0
     let pos = box.scrollTop
     let dir = 1
-    let paused = false
     let visible = true
-    let timer = null
 
     const step = (now) => {
       // Cap the time step so the montage does not jump after the tab was in the background
       const dt = last ? Math.min((now - last) / 1000, 0.1) : 0
       last = now
-      if (!paused && visible) {
+      if (visible) {
         const max = box.scrollHeight - box.clientHeight
         if (max > 0) {
           pos += dir * SPEED * dt
@@ -35,17 +32,6 @@ export default function CelebrateRuralMontage({ images }) {
       }
       frame = requestAnimationFrame(step)
     }
-
-    // Phones only: pause while a finger is touching the montage, restart shortly after it lifts
-    const onTouchStart = () => { clearTimeout(timer); paused = true }
-    const onTouchEnd = () => {
-      clearTimeout(timer)
-      timer = setTimeout(() => { pos = box.scrollTop; paused = false }, RESUME_DELAY)
-    }
-
-    box.addEventListener('touchstart', onTouchStart, { passive: true })
-    box.addEventListener('touchend', onTouchEnd)
-    box.addEventListener('touchcancel', onTouchEnd)
 
     // Only animate while the montage is on screen (saves battery on phones)
     const observer = new IntersectionObserver(
@@ -58,11 +44,7 @@ export default function CelebrateRuralMontage({ images }) {
 
     return () => {
       cancelAnimationFrame(frame)
-      clearTimeout(timer)
       observer.disconnect()
-      box.removeEventListener('touchstart', onTouchStart)
-      box.removeEventListener('touchend', onTouchEnd)
-      box.removeEventListener('touchcancel', onTouchEnd)
     }
   }, [])
 
