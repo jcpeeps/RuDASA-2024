@@ -51,10 +51,12 @@ export function KeyPin({ colour }) {
     )
 }
 
-// One map pin for one facility
+// One map pin for one facility (pins are 80% size on phones so they overlap less)
 export function makeMarker(L, p) {
     const small = p.count === null
-    const width = small ? 26 : (p.count >= 20 ? 42 : 36)
+    const phone = typeof window !== 'undefined' && window.innerWidth < 768
+    const scale = phone ? 0.8 : 1
+    const width = Math.round((small ? 26 : (p.count >= 20 ? 42 : 36)) * scale)
     const height = Math.round(width * 1.28)
     const marker = L.marker([p.lat, p.lng], {
         icon: L.divIcon({
