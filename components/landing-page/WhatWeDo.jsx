@@ -8,8 +8,8 @@ export default function WhatWeDo({ content }) {
 
     return (
         <section className="px-3">
-            <div className="container py-2 py-lg-5">
-                <div className="row my-5 py-2 py-lg-5">
+            <div className="container pt-2 pt-lg-3 pb-2 pb-lg-5">
+                <div className="row mt-3 mb-5 pt-2 pt-lg-3 pb-2 pb-lg-5">
                     <div className="col-lg-6 col-xl-6 text-center d-none d-lg-block">
                         <Image src={Illustration2} alt="" />
                     </div>
