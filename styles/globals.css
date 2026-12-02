@@ -356,3 +356,73 @@ div:hover > .press-statement-title {
 		object-fit: cover;
 	}
 }
+
+/* ===== Member map controls: same look as before on desktop ===== */
+.mm-controls {
+	display: flex;
+	flex-wrap: wrap;
+	align-items: center;
+	gap: 12px 16px;
+	margin-bottom: 1rem;
+}
+.mm-controls .mm-province,
+.mm-controls .mm-district {
+	width: auto;
+	max-width: 100%;
+}
+.mm-controls .mm-search {
+	width: auto;
+	min-width: 230px;
+	max-width: 100%;
+}
+.mm-controls .mm-buttons {
+	display: flex;
+	flex-wrap: wrap;
+	gap: 12px;
+	flex: 1 1 100%;
+}
+.mm-controls .mm-checks {
+	display: flex;
+	flex-wrap: wrap;
+	gap: 12px 24px;
+	flex: 1 1 100%;
+}
+/* Stops the global span rule above from turning the checkbox labels green and bold */
+.mm-controls span {
+	color: inherit;
+	font-weight: inherit;
+}
+
+/* ===== Member map on phones: compact controls and a shorter map ===== */
+@media (max-width: 767.98px) {
+	.mm-controls {
+		gap: 8px;
+		margin-bottom: 0.75rem;
+	}
+	.mm-controls .mm-province,
+	.mm-controls .mm-district {
+		flex: 1 1 calc(50% - 4px);
+		min-width: 0;
+		font-size: 0.9rem;
+	}
+	.mm-controls .mm-search {
+		flex: 1 1 100%;
+		width: 100%;
+	}
+	.mm-controls .mm-buttons {
+		flex: 0 0 auto;
+		gap: 8px;
+	}
+	.mm-controls .mm-buttons .btn {
+		padding: 0.3rem 0.75rem;
+		font-size: 0.9rem;
+	}
+	.mm-controls .mm-checks {
+		flex: 1 1 auto;
+		gap: 4px 16px;
+		font-size: 0.9rem;
+	}
+	.mm-map {
+		height: clamp(340px, 60vh, 560px) !important;
+	}
+}
