@@ -6,7 +6,7 @@ export default function ResourceGroups({ resources }) {
 	return (
 		<section>
 			<div>
-				<div className="d-flex flex-wrap p-1 p-md-4">
+				<div className="d-flex flex-wrap justify-content-center p-1 p-md-4">
 					{resources.map((card, index) => (
 						<ResourceCard
 							icon={`/icons/${card.slug}.svg`}
