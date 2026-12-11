@@ -10,7 +10,7 @@ section: '8'
 
 * ‭[Healthcare Workers Care Network](https://www.healthcareworkerscarenetwork.org.za) or call  ‭(0800) 212-121
 
-* [Taking Care courses to prevetn burnout in doctors Prof Conradie & Dr Janine Kirby. ](https://www.takingcare.co.za)This course also gives you CPD points.
+* [Taking Care courses to prevent burnout in doctors Prof Conradie & Dr Janine Kirby. ](https://www.takingcare.co.za)This course also gives you CPD points.
   ‬
 ## Resources & Links
 
@@ -42,10 +42,13 @@ section: '8'
 * [ Key Population Sensitisation orientation Knowledgehub](https://knowledgehub.health.gov.za/webinar/manage-key-population-sensitization-orientation)
   
 * [Sexual & Gender Diversity: Talking about sex in the consulting room Dr Muller](https://www.youtube.com/watch?v=Po7KyTICHbo)
-* 
+  
 ## Socio-emotive skills
+* [RO2025 Fostering Supportive Learning Environments Dr Muller](https://www.youtube.com/watch?v=MGWWKtUVmMM)
 
 * [RO2023 The Outstanding Rural Clinician Part 1 - 3. Dr Madeleine Muller](https://www.youtube.com/playlist?list=PLBS4k3o3cGeYK6yTgQAViDuNMLq8JtaIl)
+
+* [Funda Friday Trans Rights are Human Rights: The ethics of gender-affirming health care Dr M Muller](https://www.youtube.com/watch?v=Xj_-CkTF3R4)
 
 * [RO2023 Doctor am I dying? end of life decision conversation with your patient](https://www.youtube.com/watch?v=uEJ0yZ3YpR0)
   
@@ -67,6 +70,8 @@ assessment to identify behaviour patterns used to reduce stress.
 * [The Good doctor. The Making and the unmaking of the Physician Self in contemporary South Africa;** M Pentecost and T Cousins](https://link.springer.com/article/10.1007/s10912-019-09572-y)
 
 * [Creating a learning environment in your practice / facility;** B Mash & Jill Edwards](https://safpj.co.za/index.php/safpj/article/view/5166/6263)
+
+* [CMH FAM MED Tutorials: Socio-emotive Skills](https://www.youtube.com/playlist?list=PLaMWnazLISyzTE7h1meAdPIdsNiKSuVxF)
 
 ## Clinican Coaching by Dr Madeleine Muller, Family Physician CMH & Senior lecturer WSU, EC
 
