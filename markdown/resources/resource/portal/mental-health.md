@@ -33,11 +33,14 @@ Make sure you can:
 [NHS Mental Health Patient Leaflets and Self-help Guides](https://www.nhsinform.scot/illnesses-and-conditions/mental-health), including the Anxiety self-help guide (using CBT) for patients.[Anxiety guide](https://www.nhsinform.scot/illnesses-and-conditions/mental-health/mental-health-self-help-guides/anxiety-self-help-guide)
 
 ## Tutorials/ Webinars 
-* [RO2022 Webinar](https://www.youtube.com/embed/5lZu53p8uO0): Managing the aggressive, psychotic patient in your rurlal facility. Prof Lesley Robertson; HOD psychiatrist Sedibeng District Specialist Mental Health Team in GP & Adjunct professor in the Department of Psychiatry at WITS
-
-* [RO2023 Webinar](https://www.youtube.com/watch?v=oTlnAL2UDe4) Mood disorders in the district setting. Dr M Kanda 
+* [RO2026 A rural clinicians approach to Bipolar Disease when psychiatrists are scarce.Dr Madeleine Muller](https://www.youtube.com/watch?v=r2TWGHe1AgA&list=PLBS4k3o3cGebQFBpYHiXPw20o4GifqiTX&index=8)
 
 * [RO2024 Webinar](https://www.youtube.com/watch?v=SoJMZ3RSIJU): Approach to the patient with a chronic psychotic disorder in the district. Dr Aboobaker
+
+* [RO2023 Webinar](https://www.youtube.com/watch?v=oTlnAL2UDe4) Mood disorders in the district setting. Dr M Kanda
+
+* [RO2022 Webinar](https://www.youtube.com/embed/5lZu53p8uO0): Managing the aggressive, psychotic patient in your rurlal facility. Prof Lesley Robertson; HOD psychiatrist Sedibeng District Specialist Mental Health Team in GP & Adjunct professor in the Department of Psychiatry at WITS
+
 
 * [Tutorial video](https://youtu.be/5GuydLt59vs) De-escalating aggression in a patient with developmental disorder 
 
