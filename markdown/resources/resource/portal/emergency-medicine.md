@@ -26,8 +26,10 @@ section: '5'
 * Conscious sedation
 
 ## Hotlines
-SA Angioedema HOTLINE 0820915684
-Poison centre: 0861 555 777
+## SA Angioedema HOTLINE 0820915684
+## Poison centre: 0861555777
+
+
 
 ## Key Guidelines
 
@@ -81,7 +83,7 @@ Poison centre: 0861 555 777
 ## Websites and Apps
 * [Life in the fast Lane](https://litfl.com/library/), Includes great resources on ECG interpretation and ultrasound, acid base interpretation etc.
 
-* AEIM does a paid crash course on emergency ultrasound [Check that out Here (Broken Link)](https://www.aiem.co.za/product/ultrasound-crash-course/)
+* [Crash course on emergency ultrasound AIEM plus other courses](https://www.aiem.co.za/product/ultrasound-crash-course/) Note these courses have a fee
 
 * [POCUS point of care ultrasound certification](https://www.pocus.org/corp-point-of-care-ultrasound-fundamentals-certificate/)
 
