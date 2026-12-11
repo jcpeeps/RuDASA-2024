@@ -10,27 +10,29 @@ This includes information covered by the Rural OnBoarding programme since 2021. 
 
 ### Department of Health Programmes
 
-* [Quality Improvement Guide](/pdfs/phc-guidelines/2.%20Quality%20Improvement%20Guide%202012.pdf) The key to providing improved Quality of Care (QoC). Department of Health 2012
+* [Quality Improvement Guide 2012](/pdfs/phc-guidelines/2.%20Quality%20Improvement%20Guide%202012.pdf) The key to providing improved Quality of Care (QoC). Department of Health 2012
 
 * [National Core Standards for Health Establishments in South Africa. Abridged version National Department of Health 2011](https://static.pmg.org.za/docs/120215abridge_0.pdf)
 
-* Office of Health Standards Compliance website & contacts [OHSC](https://ohsc.org.za)
+* [Office of Health Standards Compliance website & contacts](https://ohsc.org.za)
 
-* Ideal Clinic South Africa monitoring programme [website](https://www.idealhealthfacility.org.za)
+* [Ideal Clinic South Africa monitoring programme](https://www.idealhealthfacility.org.za)
 
 * [Ideal Hospital Realisation and Maintenance Framework Manual 2022](https://knowledgehub.health.gov.za/elibrary/ideal-hospital-realisation-and-maintenance-framework-manual-july-2022)
 
-* [Handbook for District Clinical Specialist Teams] (https://knowledgehub.health.gov.za/elibrary/handbook-district-clinical-specialist-teams-dcst)
+* [Handbook for District Clinical Specialist Teams](https://knowledgehub.health.gov.za/elibrary/handbook-district-clinical-specialist-teams-dcst)
 
 ### Medico-Legal Resources
 
-* RO2023 How not to get trampled by the medico-legal stampede. Dr Ben Gaunt [Webinar](https://www.youtube.com/watch?v=BurjV1XXv7A)
+* [RO2026  Ethics and moral injury in rural health care Prof Andy Parrish](https://www.youtube.com/watch?v=b-4TUuS-qnc)
 
-* The emergency management of a rape case in a nutshell: Kotze & Brits SAFPJ [Article](https://safpj.co.za/index.php/safpj/article/view/4788/56940)
+* [RO2023 How not to get trampled by the medico-legal stampede. Dr Ben Gaunt](https://www.youtube.com/watch?v=BurjV1XXv7A)
 
-* Guidelines for Medical Disability Grant (DG) assessments. Zithulele  [Read here](http://www.zithulele.org/uploads/4/1/4/2/4142372/guidelines_for_medical_dg_assessments.pdf)
+* [The emergency management of a rape case in a nutshell: Kotze & Brits SAFPJ](https://safpj.co.za/index.php/safpj/article/view/4788/56940)
 
-* A Guide for completing the Death Notification Form (DNF) – BI-1663. Pieterse et al. [DNF](https://www.samrc.ac.za/sites/default/files/files/2017-07-03/codcapril09.pdf)
+* [Guidelines for Medical Disability Grant (DG) assessments. Zithulele](http://www.zithulele.org/uploads/4/1/4/2/4142372/guidelines_for_medical_dg_assessments.pdf)
+
+* [A Guide for completing the Death Notification Form (DNF) – BI-1663. Pieterse et al.](https://www.samrc.ac.za/sites/default/files/files/2017-07-03/codcapril09.pdf)
 
 * [WHO Towards eliminating avoidable harm in health care 2022](https://knowledgehub.health.gov.za/elibrary/towards-eliminating-avoidable-harm-health-care)
 
@@ -38,7 +40,7 @@ This includes information covered by the Rural OnBoarding programme since 2021. 
 
 * [National Guideline for Patient Safety Incident Reporting and Learning in the Health Sector of South Africa - 2022](https://knowledgehub.health.gov.za/elibrary/national-guideline-patient-safety-incident-reporting-and-learning-health-sector-south)
 
-* [Capacity Building on Reporting of cases of child abuse and Part B of the National Child Protection Register](Capacity Building on Reporting of cases of child abuse and Part B of the National Child Protection Register)
+* [Capacity Building on Reporting of cases of child abuse and Part B of the National Child Protection Register](https://knowledgehub.health.gov.za/webinar/capacity-building-reporting-cases-child-abuse-and-part-b-national-child-protection-0)
 
 * [The South African Journal of Bioethics and law](https://samajournals.co.za/index.php/sajbl/index)
 
