@@ -25,44 +25,60 @@ section: '5'
 
 * Conscious sedation
 
+## Hotlines
+SA Angioedema HOTLINE 0820915684
+Poison centre: 0861 555 777
+
 ## Key Guidelines
 
-[Emergency Medicine for the Western Cape manual](https://mdinc.co.za/store/products/books/emergency-medicine-guidance-western-cape-4th-edition/): an excellent South African / DOH based manual that used to be available as printed copies
-
-[Fundamentals of Emergency Care 2016 (Emergency Medicine Cape Town)](https://www.emct.info/uploads/1/4/1/7/14175478/fec_manual_contents.pdf) For all your posters / algorithms: The Resuscitation council of South Africa make them available for free (but you have to go and fetch). Or you can [download and print here](https://resus.co.za/subpages/RCSA_Information/Resources/Algorithms.html)
+[Emergency Medicine Algorithms Posters](https://resus.co.za/?p=17838)
 
 [SATS South African Triage Scale manual](https://emssa.org.za/special-interest-groups/the-south-african-triage-scale-sats/)
 
 [EMSSA practice guidelines](https://emssa.org.za/practice-guidelines/)
 
+[Emergency Medicine for the Western Cape manual](https://mdinc.co.za/store/products/books/emergency-medicine-guidance-western-cape-4th-edition/): an excellent South African / DOH based manual that used to be available as printed copies
+
+[Fundamentals of Emergency Care 2016 (Emergency Medicine Cape Town)](https://www.emct.info/uploads/1/4/1/7/14175478/fec_manual_contents.pdf) 
+
 [Primary management of burn injuries](https://safpj.co.za/index.php/safpj/article/view/5202/6319)
 
 [Basics of Burn Care](https://basicsofburncare.org)
 
-[Life in the fast lane: Hypothermia associated toxidromes](https://litfl.com/hyperthermia-associated-toxidromes/)
+[Hyperthermia-associated toxidromes](https://litfl.com/hyperthermia-associated-toxidromes/)
 
-[African Snakebite Institute APP](https://www.africansnakebiteinstitute.com/app/)
+[Primary Emergency Care for Healthcare Providers available at Takealot](https://www.takealot.com/primary-emergency-care-for-healthcare-providers/PLID98931747?srsltid=AfmBOorAcYtwcQ72TaapPGvRewG6a1rpbiE8uZVt47hmjZLBNi7IZZAO)
 
 [A Guide to the Management of Common Medical Emergencies in Adults 13th Edition, 2023](https://mdinc.co.za/store/products/books/a-guide-to-the-management-of-common-medical-emergencies-in-adults-13th-edition-2023/)
 
-## Reading material / Tutorials / Webinars / Additional resources
+ [A guide to the management of common medical emergencies in adults 2020](https://mdinc.co.za/store/products/books/a-guide-to-the-management-of-common-medical-emergencies-in-adults-12th-edition-2020/), This you have to buy for R200.
 
-* [Emergency Medicine Cape Town YouTube Channel](https://www.youtube.com/channel/UCDP5VfSnQ3AB1xgPbMUTniw), Excellent set of teaching videos including how to insert an ICD, surturing techniques, intubation, shoulder relocation and much more. You can also see their website
+## Webinars
+* [RO2026 Trauma: Update on current fluid trends Dr Lategan](https://www.youtube.com/watch?v=vEAsEs1x2A0&t=25s)
 
-* [A guide to the management of common medical emergencies in adults 2020](https://mdinc.co.za/store/products/books/a-guide-to-the-management-of-common-medical-emergencies-in-adults-12th-edition-2020/), This you have to buy for R200.
+* [RO2025 Angioedema Dr Cascia Day](https://www.youtube.com/watch?v=iPr9UwHLwM0)
 
-* [RO2022 Standardised approach to any emergency, Dr Jurgens Staats](https://youtu.be/aFzyQs64Z9Y)
+* [RAMP2025 Treatment of snakebite Dr Christoff Bell](https://www.youtube.com/watch?v=ghUJVHKOrHg)
+
+* [RAMP2025 Rabies prevention and post exposure prophylaxis Dr Sian Geraty](https://www.youtube.com/watch?v=mGouMms9lBU)
+
+* [RAMP2025 Palliative Care in the Emergency Centre Dr Katya Evans](https://www.youtube.com/watch?v=AtqqIzSNzPA)
+
+* [RAMP2025 Assessing Para suicide in A&E](https://www.youtube.com/watch?v=qQ47_tv1Eo4)
+  
+* [RO2024 Managing Burns in the District Setting](https://www.youtube.com/watch?v=6wZfVB9rNrY) [RO2022 Standardised approach to any emergency, Dr Jurgens Staats](https://youtu.be/aFzyQs64Z9Y)
+
+* [RO2023 Just Breathe: All about the airway Dr Hoffe & Dr McCreesh](https://www.youtube.com/watch?v=gpZqH2-AVGE)
 
 * [RO2022 Triage: How well do you know your SATS? Dr Sian Geraty](https://youtu.be/TgEYKoyWub4)
 
 * [RO2022 Internal Medicine Emergencies Prof Andy Parrish](https://www.youtube.com/watch?v=HB6BAmTDink&feature=youtu.be)
 
-* [RO2023 Just Breathe: All about the airway Dr Hoffe & Dr McCreesh](https://www.youtube.com/watch?v=gpZqH2-AVGE)
-
-* [RO2024 Managing Burns in the District Setting](https://www.youtube.com/watch?v=6wZfVB9rNrY)
-
+* [RO2022 Standardised approach to an emergency Dr Staats](https://www.youtube.com/watch?v=aFzyQs64Z9Y)
+  
 * [Anaesthesia for Burns webinar:A brief overview of some of the principles of perioperative burns care at district hospital level by Dr Dave Bishop](https://www.youtube.com/watch?v=uJdC2S3SbpY&t=144s)
 
+## Websites and Apps
 * [Life in the fast Lane](https://litfl.com/library/), Includes great resources on ECG interpretation and ultrasound, acid base interpretation etc.
 
 * AEIM does a paid crash course on emergency ultrasound [Check that out Here (Broken Link)](https://www.aiem.co.za/product/ultrasound-crash-course/)
@@ -70,8 +86,15 @@ section: '5'
 * [POCUS point of care ultrasound certification](https://www.pocus.org/corp-point-of-care-ultrasound-fundamentals-certificate/)
 
 * [Rural Life Support group](https://rlsg.org/)
+  
+* [Emergency Medicine Cape Town YouTube Channel](https://www.youtube.com/channel/UCDP5VfSnQ3AB1xgPbMUTniw), Excellent set of teaching videos including how to insert an ICD, surturing techniques, intubation, shoulder relocation and much more. You can also see their website
 
 * [EMGuidance App Google Play](https://play.google.com/store/apps/details?id=emguidance.tompsa&hl=en&gl=US) [EMGuidance App ITunes](https://apps.apple.com/za/app/emguidance-medicines-info/id789625087)
+
+* [African Snakebite Institute APP](https://www.africansnakebiteinstitute.com/app/)
+
+* [Snakebite database](https://www.nsbd.co.za)
+  
 
 Here is [RuDASA Library EMS Folder](https://drive.google.com/drive/folders/1Hk6fHM9wjqDogs9gCToCn72vn1CJgALK)
 
